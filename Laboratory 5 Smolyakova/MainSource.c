@@ -1,9 +1,10 @@
 #include<stdio.h>
 #include<stdbool.h>
-#include<math.h>
+#include"ArraySource_Heaer.h"
 
 
 #define DEBUG
+#define DAYS_IN_WEEK 7
 
 int EnterNumber()
 {
@@ -32,86 +33,34 @@ int EnterNumber()
 	return  number;
 }
 
-
-
-int FindMaxDay_Id(int* arr, int sizeArr, int* maxDay_shagi)
-{
-	int maxShagi = arr[0];
-	int idDay = 0;
-	for (int i = 0; i < sizeArr; i++)
-	{
-		if (arr[i] > maxShagi)
-		{
-			maxShagi = arr[i];
-			idDay = i;
-		}
-	}
-	*maxDay_shagi = maxShagi;
-	return idDay;
-}
-
-
-//
-//int* DaysLowThenAim(int* arr, int sizeArr, int aimG)
-//{
-//	int idDay_low[7];
-//	for (int i = 0; i < sizeArr; i++)
-//	{
-//		if (arr[i] < aimG)
-//		{
-//			
-//		}
-//	}
-//	return idDay_low;
-//}
-
-#ifdef DEBUG
-
-void VivodArr(int* arr, int sizeArr)
-{
-	for (int i = 0; i < sizeArr; i++)
-	{
-		printf("%d = %d", i + 1, arr[i]);
-	}
-}
-
-#endif // DEBUG
-
-
-
-int SumShagi(int* arr, int sizeArr)
-{
-	int sum = 0;
-	for (int i = 0; i < sizeArr; i++)
-	{
-		sum += arr[i];
-	}
-	return sum;
-}
-
-
-
 int main()
 {
 	printf("Entet aim G\n");
 	int tragetG = EnterNumber();
 
+	//array
+	int shagiInday[DAYS_IN_WEEK];
+	
 
-	int shagiInday[7];
-
-
-
-	for (int i = 0; i < 7; i++)
+	//inizArray
+	for (int i = 0; i < DAYS_IN_WEEK; i++)
 	{
 		printf("Enter n shagov for %d day", i + 1);
 		shagiInday[i] = EnterNumber();
 	}
 
-	int sum = SumShagi(shagiInday, 7);
-	float average = (float)sum / 7.0f;
-	printf("Sum = %d\n", sum);
-	printf("Average = %f. To int = %d\n", average, (int)average);
 
+	int sum = FindSumSgagov(shagiInday, DAYS_IN_WEEK);
+	float averageShagi = FindAverageShagi(shagiInday, DAYS_IN_WEEK);
+	int idMaxDay = FindIdMaxDay(shagiInday, DAYS_IN_WEEK);
+	int shagiInMaxDay = shagiInday[idMaxDay];
+
+	//vivod
+	printf("Sum sgahov = %d\n", sum);
+	printf("Average shagi = %f\n", averageShagi);
+	printf("Better day in week\n Id = %d, Shagi = %d\n", idMaxDay + 1, shagiInMaxDay);
+	
+	
 
 	return 0;
 

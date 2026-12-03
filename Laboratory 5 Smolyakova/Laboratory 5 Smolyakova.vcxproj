@@ -139,7 +139,11 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="ArraySource.c" />
     <ClCompile Include="MainSource.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ArraySource_Heaer.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

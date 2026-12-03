@@ -18,5 +18,13 @@
     <ClCompile Include="MainSource.c">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
+    <ClCompile Include="ArraySource.c">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ArraySource_Heaer.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
