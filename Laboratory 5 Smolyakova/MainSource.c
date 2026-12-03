@@ -60,7 +60,19 @@ int main()
 	printf("Average shagi = %f\n", averageShagi);
 	printf("Better day in week\n Id = %d, Shagi = %d\n", idMaxDay + 1, shagiInMaxDay);
 	
+
 	
+	int lowerDays[DAYS_IN_WEEK] = { 0 };
+
+	
+	int countLowerDays = FillArrayLowerThanAim(shagiInday, DAYS_IN_WEEK, tragetG, lowerDays);
+
+	
+	
+	for (int i = 0; i < countLowerDays; i++)
+	{
+		printf("IdDay: %d | Znaz: %d\n", i+1, lowerDays[i]);
+	}
 
 	return 0;
 

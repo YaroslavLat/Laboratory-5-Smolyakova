@@ -3,7 +3,7 @@
 #include<windows.h>
 
 #define DEBUG
-
+#define DAYS_IN_WEEK 7
 
 #ifdef DEBUG
 void VivodArr(int* arr, int sizeArr)
@@ -55,6 +55,23 @@ float FindAverageShagi(int* arr, int sizeArr)
 	}
 	float average_res = (float)sum / (float)sizeArr;
 	return average_res;
+}
+
+
+// Принимает исходный массив, его размер, цель и пустой массив для записи результата.
+// Возвращает количество реально записанных элементов.
+int FillArrayLowerThanAim(int* arr, int sizeArr, int targetAim, int* lowerDays)
+{
+	int idDay = 0;
+	for (int i = 0; i < sizeArr; i++)
+	{
+		if (arr[i] < targetAim)
+		{
+			lowerDays[idDay] = arr[i];
+			idDay++;
+		}
+	}
+	return idDay;
 }
 
 
