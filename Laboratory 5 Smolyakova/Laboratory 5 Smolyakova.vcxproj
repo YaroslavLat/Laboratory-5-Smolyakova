@@ -140,6 +140,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="ArraySource.c" />
+    <ClCompile Include="AutoTest.c" />
     <ClCompile Include="MainSource.c" />
   </ItemGroup>
   <ItemGroup>

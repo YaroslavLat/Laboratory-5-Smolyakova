@@ -6,6 +6,8 @@
 #define DEBUG
 #define DAYS_IN_WEEK 7
 
+
+
 int EnterNumber()
 {
 	bool isAllCorrect = false;
@@ -33,8 +35,15 @@ int EnterNumber()
 	return  number;
 }
 
+
+
+
+
+
+
 int main()
 {
+	//iniz target
 	printf("Entet aim G\n");
 	int tragetG = EnterNumber();
 
@@ -63,16 +72,20 @@ int main()
 
 	
 	int lowerDays[DAYS_IN_WEEK] = { 0 };
-
-	
 	int countLowerDays = FillArrayLowerThanAim(shagiInday, DAYS_IN_WEEK, tragetG, lowerDays);
 
-	
-	
-	for (int i = 0; i < countLowerDays; i++)
+	for (int i = 0; i < DAYS_IN_WEEK; i++)
 	{
-		printf("IdDay: %d | Znaz: %d\n", i+1, lowerDays[i]);
+		for (int j = 0; j < countLowerDays; j++)
+		{
+			if (lowerDays[j] == shagiInday[i])
+			{
+				printf("Day [%d]: %d\n", i + 1, lowerDays[j]);
+			}
+		}
 	}
+	
+
 
 	return 0;
 

@@ -21,6 +21,9 @@
     <ClCompile Include="ArraySource.c">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
+    <ClCompile Include="AutoTest.c">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="ArraySource_Heaer.h">

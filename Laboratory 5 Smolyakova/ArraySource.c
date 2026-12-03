@@ -58,8 +58,6 @@ float FindAverageShagi(int* arr, int sizeArr)
 }
 
 
-// Принимает исходный массив, его размер, цель и пустой массив для записи результата.
-// Возвращает количество реально записанных элементов.
 int FillArrayLowerThanAim(int* arr, int sizeArr, int targetAim, int* lowerDays)
 {
 	int idDay = 0;
